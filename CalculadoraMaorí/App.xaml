@@ -1,0 +1,54 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:CalculadoraMaorí"
+             x:Class="CalculadoraMaorí.App">
+    
+    <Application.Resources>
+
+
+            <!-- Tema claro -->
+            <ResourceDictionary x:Key="Light">
+                <Color x:Key="PageBackground">#FFFFFF</Color>
+                <Color x:Key="DisplayTextColor">#000000</Color>
+                <Color x:Key="NumButtonColor">#F2F2F2</Color>
+                <Color x:Key="OperatorColor">#DD2508</Color>
+                <Color x:Key="TopButtonColor">#FF9500</Color>
+            </ResourceDictionary>
+
+            <!-- Tema oscuro -->
+            <ResourceDictionary x:Key="Dark">
+                <Color x:Key="PageBackground">#1C1C1E</Color>
+                <Color x:Key="DisplayTextColor">#FFFFFF</Color>
+                <Color x:Key="NumButtonColor">#505050</Color>
+                <Color x:Key="OperatorColor">#DD2508</Color>
+                <Color x:Key="TopButtonColor">#FF9500</Color>
+            </ResourceDictionary>
+
+            <!-- Estilos para botones -->
+            <Style x:Key="NumButton" TargetType="Button">
+            <Setter Property="BackgroundColor" Value="{DynamicResource PageBackground}"/>
+                <Setter Property="TextColor"  Value="{DynamicResource NumButtonColor}"/>
+                <Setter Property="CornerRadius" Value="40"/>
+                <Setter Property="FontSize" Value="28"/>
+            </Style>
+
+            <Style x:Key="OperatorButton" TargetType="Button">
+            <Setter Property="BackgroundColor" Value="{DynamicResource PageBackground}"/>
+                <Setter Property="TextColor"  Value="{DynamicResource OperatorColor}"/>
+                <Setter Property="CornerRadius" Value="40"/>
+                <Setter Property="FontSize" Value="28"/>
+            </Style>
+
+            <Style x:Key="TopButton" TargetType="Button">
+            <Setter Property="BackgroundColor" Value="{DynamicResource PageBackground}"/>
+                <Setter Property="TextColor" Value="{DynamicResource TopButtonColor}"/>
+                <Setter Property="CornerRadius" Value="40"/>
+                <Setter Property="FontSize" Value="28"/>
+            </Style>
+
+            <Style x:Key="EqualButton" TargetType="Button" BasedOn="{StaticResource OperatorButton}">
+            </Style>
+
+    </Application.Resources>
+</Application>
